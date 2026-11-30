@@ -17,3 +17,27 @@
     text-align: center;
     color: #ffffff;
 }
+
+.table-filmes{
+    margin-top: 15px;
+    border: 1px solid #A879C8;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.table-filmes th{
+    border: 1px solid #A879C8;
+    background-color: #E8DFF1;
+    color: #ffffff;
+}
+
+.table-filmes td{
+    border: 2px solid #A879C8;
+    background-color: #ffffff;
+    color: #24172B;
+}
+
+.table-filmes th{
+    text-align: center;  
+}
