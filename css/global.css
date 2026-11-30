@@ -1,1 +1,19 @@
 @import url(./reset.css);
+
+.main-content{
+    padding: 20px;
+    background-color: #EDE5F5;
+}
+
+.header-title{
+    margin-bottom: 15px;
+    padding: 20px;
+    background-color: #D8C2E8 ;
+    color: #352044;
+    text-align: center;
+}
+
+.titulo-filmes {
+    text-align: center;
+    color: #ffffff;
+}
