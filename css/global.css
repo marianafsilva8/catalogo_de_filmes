@@ -37,15 +37,15 @@
     padding: 12px;
     border: 1px solid #b38ac5;
     vertical-align: top;
-    text-align: justify;
+    text-align: center;
     line-height: 1.3;
-    overflow-wrap: break-word;
+    vertical-align: middle;
 }
 
 .elenco-lista{
     padding-left: 20px;
     margin: 0;
-    text-align: center;
+    align-items: center;
     list-style: none;
     /* --> list-style tira a bolinha (tópico) */
 }
@@ -71,7 +71,9 @@
 
 .titulo-lancamento {
     text-align: center;
-    color: #ffffff;
+    color: #8F00FF;
+    font-size: 20px;
+    border-radius: 10px;
 }
 
 .table-lancamento{
@@ -93,9 +95,9 @@
     padding: 12px;
     border: 1px solid #b38ac5;
     vertical-align: top;
-    text-align: justify;
+    text-align: center;
     line-height: 1.3;
-    overflow-wrap: break-word;
+    vertical-align: middle;
 }
 
 .table-lancamento img {
