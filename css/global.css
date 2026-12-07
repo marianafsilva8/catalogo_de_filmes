@@ -42,6 +42,14 @@
     overflow-wrap: break-word;
 }
 
+.elenco-lista{
+    padding-left: 20px;
+    margin: 0;
+    text-align: center;
+    list-style: none;
+    /* --> list-style tira a bolinha (tópico) */
+}
+
 
 .table-filmes img {
     width: 100%;
@@ -51,8 +59,9 @@
 
 .table-filmes iframe {
     width: 100%;
-    height: auto;
+    height: 300px;
     border: none;
+    margin: auto;
 }
 
 .table-filmes audio {
@@ -97,8 +106,9 @@
 
 .table-lancamento iframe {
     width: 100%;
-    height: auto;
+    height: 300px;
     border: none;
+    margin: auto;
 }
 
 .table-lancamento audio {
