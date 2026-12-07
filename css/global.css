@@ -33,11 +33,12 @@
     text-align: center;
 }
 
-.table-filmes td{
-    padding: 10px;
+.table-filmes td {
+    padding: 12px;
     border: 1px solid #b38ac5;
     vertical-align: top;
-    text-align: left;
+    text-align: justify;
+    line-height: 1.3;
     overflow-wrap: break-word;
 }
 
