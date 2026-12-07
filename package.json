@@ -1,0 +1,28 @@
+{
+  "name": "catalogo_filmes",
+  "version": "1.0.0",
+  "description": "tabela de filmes",
+  "keywords": [
+    "tabela",
+    "html",
+    "css"
+  ],
+  "homepage": "https://github.com/marianafsilva8/catalogo_de_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/marianafsilva8/catalogo_de_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marianafsilva8/catalogo_de_filmes.git"
+  },
+  "license": "ISC",
+  "author": "Mariana",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "doc"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
