@@ -55,13 +55,15 @@
     width: 100%;
     height: auto;
     display: block;
+    border: 4px solid #6A0DAD;
 }
 
 .table-filmes iframe {
     width: 100%;
-    height: 300px;
+    height: auto;
     border: none;
-    margin: auto;
+    display: block;
+    margin: 0 auto;
 }
 
 .table-filmes audio {
@@ -104,13 +106,15 @@
     width: 100%;
     height: auto;
     display: block;
+    border: 4px solid #6A0DAD;
 }
 
 .table-lancamento iframe {
     width: 100%;
-    height: 300px;
+    height: auto;
     border: none;
-    margin: auto;
+    display: block;
+    margin: 0 auto;
 }
 
 .table-lancamento audio {
