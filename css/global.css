@@ -19,25 +19,45 @@
 }
 
 .table-filmes{
-    margin-top: 15px;
-    border: 1px solid #A879C8;
     width: 100%;
+    min-width: 1200px;
     border-collapse: collapse;
-    background-color: #ffffff;
+    table-layout: fixed;
 }
 
 .table-filmes th{
     border: 1px solid #A879C8;
     background-color: #E8DFF1;
     color: #ffffff;
+    padding: 10px;
+    text-align: center;
 }
 
 .table-filmes td{
-    border: 2px solid #A879C8;
-    background-color: #ffffff;
-    color: #24172B;
+    padding: 10px;
+    border: 1px solid #b38ac5;
+    vertical-align: top;
+    text-align: left;
+    overflow-wrap: break-word;
 }
 
-.table-filmes th{
-    text-align: center;  
+
+.table-filmes img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
+
+.table-filmes iframe {
+    width: 100%;
+    height: auto;
+    border: none;
+}
+
+.table-filmes audio {
+    width: 100%;
+    max-width: 250px;
+}
+
+
+
